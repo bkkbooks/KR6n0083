@@ -1,14 +1,11 @@
 canonical_identifier: bkk:krp/KR6n0083/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 大乘阿毗達磨雜集論述記目次卷第一本事分中三法品第一之一卷第二本事分中三法品第一之餘行蘊何相已下卷第三本事分中三法品第一之餘云何建立受蘊已下卷第四本事分中三法品第一之餘問於不可記事已下卷第五本事分中三法品第一之二卷第六本事分中三法品第一之三本事分中三法品第一之四卷第七本事分中三法品第一之五決擇分中諦品第一之一卷第八決擇分中諦品第一之二決擇分中諦品第一之三卷第九決擇分中諦品第一之四決擇分中諦品第一之五決擇分中法品第二之一卷第十決擇分中法品第二之二決擇分中得品第三之一決擇分中得品第三之二不完大乘阿毗達磨雜集論述記目次終
   hash: sha256:74dd19f2aec2f6595bfb54976501d5975adbad4155f2705b94a720d8a046a5d0
   markers:
   - {type: 其他, offset: 0, content: 目次, id: KR6n0083_X_000-mulu-1, level: '1'}
   - {type: 其他, offset: 259, content: 大乘阿毗達磨雜集論述記, id: KR6n0083_X_000-mulu-2, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 雜集論述記
   edition:
@@ -17,4 +14,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X48/X48n0796.xml
     old_id: X48n0796
-hash: sha256:f3a826c07cc8db3d403b56f02bba69fa1646a09498598feb116984dc27765530
+hash: sha256:678ced6867414bd219cddc481d3f6453406730d3a571789bc317d5e0fc368222

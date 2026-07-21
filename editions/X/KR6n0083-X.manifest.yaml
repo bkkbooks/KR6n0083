@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6n0083_000-X.yaml, hash: 'sha256:f3a826c07cc8db3d403b56f02bba69fa1646a09498598feb116984dc27765530'}
+  - {seq: 0, filename: KR6n0083_000-X.yaml, hash: 'sha256:678ced6867414bd219cddc481d3f6453406730d3a571789bc317d5e0fc368222'}
   - {seq: 1, filename: KR6n0083_001-X.yaml, hash: 'sha256:8d2a665e9e9fe724758c090418b190d5e4363cf2ad2e751579c06799e6059a56'}
   - {seq: 2, filename: KR6n0083_002-X.yaml, hash: 'sha256:cdc909799bdb3cfe4d08dfba38e4de0e609c8e5220da4acac65c780128c76655'}
   - {seq: 3, filename: KR6n0083_003-X.yaml, hash: 'sha256:ef83b7356e0f298773f6e3b89120439254cc0062947560ccff84b56287c497f8'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 9, filename: KR6n0083_009-X.yaml, hash: 'sha256:47d40ac0f3552033beffa891b0f771d602be2cc4020c24385ca6cc4741c75d3e'}
   - {seq: 10, filename: KR6n0083_010-X.yaml, hash: 'sha256:e13e0b43aeffd5ba58e748055dacda501b4744a35a66b1d412607dfafc43204a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6n0083_000-X.markers.yaml, hash: 'sha256:de22c23808583e6e38cea1fc1395e523b40a5662ac20cd54a6da63bd6883c0d3'}
+  - {seq: 0, role: markers, filename: assets/KR6n0083_000-X.markers.yaml, hash: 'sha256:cad074bc4d9805b2f6efe1f81a9ef61e8e6fa8139265d979745b6499447c1f9c'}
   - {seq: 1, role: markers, filename: assets/KR6n0083_001-X.markers.yaml, hash: 'sha256:9a1afc974c6a1d2a122b3fe282ef459b54ebc07371d4ed151281b2dd28b1edec'}
   - {seq: 2, role: markers, filename: assets/KR6n0083_002-X.markers.yaml, hash: 'sha256:42d64144ba7f575a4c13874c63cd62a448295746028dc3252a71d491af74789b'}
   - {seq: 3, role: markers, filename: assets/KR6n0083_003-X.markers.yaml, hash: 'sha256:662c975951c456a7cd2b04496e47ef60efeabc0f0cfef32bff50e11f125f7fd2'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6n0083_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 目次
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6n0083_X_000-mulu-2
     span:
-    - front
+    - body
     - 259
     - 259
   label: 大乘阿毗達磨雜集論述記
@@ -163,4 +163,4 @@ table_of_contents:
   label: 大乘阿毗達磨雜集論述記卷第十第十二至十六
   type: juan
   level: 1
-hash: sha256:a486d021a35c47c7050ab39d4754eef01149292a5368ac0d25df3385d8ef7993
+hash: sha256:98e969ec1f5c946e4431e0ebd360de974cb98e5d9c680abe0a53167cd4367c9e
